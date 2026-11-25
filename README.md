@@ -5,7 +5,7 @@ I'm chopped and lame why do i even play this game wait #bars
   <img src="https://i.pinimg.com/originals/fc/bf/56/fcbf5678666e74a7bb7534b6592e1327.gif"
 </p>
 <div align="center">
-  <a href="https://necluda.straw.page" target="_blank">strawpage</a> >⩊< <a href="https://dinraal.atabook.org" target="_blank">atabook</a><br> 
+  <a href="https://eggzoidal.straw.page" target="_blank">strawpage</a> >⩊< <a href="https://dinraal.atabook.org" target="_blank">atabook</a><br> 
   be nice to me <br>
     user used to be @/izurudotcom btw <br>
     in college majoring in doom and despair so i play a pony game to relax <br>
