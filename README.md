@@ -5,10 +5,9 @@ I'm chopped and lame why do i even play this game wait #bars
   <img src="https://i.pinimg.com/originals/fc/bf/56/fcbf5678666e74a7bb7534b6592e1327.gif"
 </p>
 <div align="center">
-  <a href="https://eggzoidal.straw.page" target="_blank">strawpage</a> >⩊< <a href="https://dinraal.atabook.org" target="_blank">atabook</a><br> 
+
   be nice to me <br>
-    user used to be @/izurudotcom btw <br>
-    in college majoring in doom and despair so i play a pony game to relax <br>
+   
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/6719f744-41ab-47f2-a77e-d0689cf03909" />
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/9c6fdf5c-8b12-4ec0-8c72-c629423f6de0" />
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/4a5d28e7-0c59-423a-a7c5-bf568d2c7669" />
